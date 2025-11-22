@@ -1,0 +1,528 @@
+[2025-11-18T10:05:08.505+0000] {processor.py:186} INFO - Started process (PID=163) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:05:08.506+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:05:08.508+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:05:08.508+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:05:08.909+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:05:08.998+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:05:08.997+0000] {override.py:1900} INFO - Created Permission View: can read on DAG:etl_unified_meter_data
+[2025-11-18T10:05:09.007+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:05:09.007+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG:etl_unified_meter_data
+[2025-11-18T10:05:09.014+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:05:09.014+0000] {override.py:1900} INFO - Created Permission View: can edit on DAG:etl_unified_meter_data
+[2025-11-18T10:05:09.021+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:05:09.021+0000] {override.py:1900} INFO - Created Permission View: can read on DAG Run:etl_unified_meter_data
+[2025-11-18T10:05:09.028+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:05:09.028+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:etl_unified_meter_data
+[2025-11-18T10:05:09.035+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:05:09.035+0000] {override.py:1900} INFO - Created Permission View: can create on DAG Run:etl_unified_meter_data
+[2025-11-18T10:05:09.041+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:05:09.041+0000] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:etl_unified_meter_data
+[2025-11-18T10:05:09.042+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:05:09.042+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:05:09.051+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:05:09.051+0000] {dag.py:3262} INFO - Creating ORM DAG for etl_unified_meter_data
+[2025-11-18T10:05:09.061+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:05:09.061+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 09:45:00+00:00, run_after=2025-11-18 10:00:00+00:00
+[2025-11-18T10:05:09.081+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.580 seconds
+[2025-11-18T10:05:39.548+0000] {processor.py:186} INFO - Started process (PID=165) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:05:39.549+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:05:39.552+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:05:39.552+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:05:40.194+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:05:40.214+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:05:40.214+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:05:40.231+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:05:40.231+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 09:45:00+00:00, run_after=2025-11-18 10:00:00+00:00
+[2025-11-18T10:05:40.252+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.712 seconds
+[2025-11-18T10:06:10.642+0000] {processor.py:186} INFO - Started process (PID=167) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:06:10.644+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:06:10.647+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:06:10.647+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:06:11.082+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:06:11.116+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:06:11.116+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:06:11.138+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:06:11.137+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 09:45:00+00:00, run_after=2025-11-18 10:00:00+00:00
+[2025-11-18T10:06:11.157+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.521 seconds
+[2025-11-18T10:06:41.566+0000] {processor.py:186} INFO - Started process (PID=169) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:06:41.568+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:06:41.570+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:06:41.570+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:06:41.976+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:06:41.997+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:06:41.996+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:06:42.018+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:06:42.018+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 09:45:00+00:00, run_after=2025-11-18 10:00:00+00:00
+[2025-11-18T10:06:42.036+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.475 seconds
+[2025-11-18T10:07:12.419+0000] {processor.py:186} INFO - Started process (PID=201) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:07:12.420+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:07:12.422+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:07:12.422+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:07:12.792+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:07:12.810+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:07:12.809+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:07:12.825+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:07:12.825+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:00:00+00:00, run_after=2025-11-18 10:15:00+00:00
+[2025-11-18T10:07:12.841+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.426 seconds
+[2025-11-18T10:07:43.401+0000] {processor.py:186} INFO - Started process (PID=203) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:07:43.402+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:07:43.405+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:07:43.404+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:07:43.785+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:07:43.805+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:07:43.804+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:07:43.820+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:07:43.820+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:00:00+00:00, run_after=2025-11-18 10:15:00+00:00
+[2025-11-18T10:07:43.839+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.442 seconds
+[2025-11-18T10:08:14.354+0000] {processor.py:186} INFO - Started process (PID=205) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:08:14.355+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:08:14.357+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:08:14.357+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:08:14.737+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:08:14.757+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:08:14.757+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:08:14.776+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:08:14.775+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:00:00+00:00, run_after=2025-11-18 10:15:00+00:00
+[2025-11-18T10:08:14.796+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.447 seconds
+[2025-11-18T10:08:45.263+0000] {processor.py:186} INFO - Started process (PID=207) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:08:45.265+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:08:45.268+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:08:45.268+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:08:45.736+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:08:45.759+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:08:45.759+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:08:45.777+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:08:45.777+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:00:00+00:00, run_after=2025-11-18 10:15:00+00:00
+[2025-11-18T10:08:45.795+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.538 seconds
+[2025-11-18T10:09:16.216+0000] {processor.py:186} INFO - Started process (PID=239) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:09:16.217+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:09:16.219+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:09:16.219+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:09:16.589+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:09:16.608+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:09:16.608+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:09:16.624+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:09:16.624+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:00:00+00:00, run_after=2025-11-18 10:15:00+00:00
+[2025-11-18T10:09:16.643+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.431 seconds
+[2025-11-18T10:09:47.037+0000] {processor.py:186} INFO - Started process (PID=241) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:09:47.038+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:09:47.040+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:09:47.040+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:09:47.416+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:09:47.440+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:09:47.440+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:09:47.455+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:09:47.455+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:00:00+00:00, run_after=2025-11-18 10:15:00+00:00
+[2025-11-18T10:09:47.473+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.440 seconds
+[2025-11-18T10:10:17.996+0000] {processor.py:186} INFO - Started process (PID=243) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:10:17.997+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:10:17.999+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:10:17.999+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:10:18.367+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:10:18.387+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:10:18.386+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:10:18.404+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:10:18.404+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:00:00+00:00, run_after=2025-11-18 10:15:00+00:00
+[2025-11-18T10:10:18.421+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.430 seconds
+[2025-11-18T10:10:48.889+0000] {processor.py:186} INFO - Started process (PID=245) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:10:48.890+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:10:48.892+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:10:48.892+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:10:49.244+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:10:49.264+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:10:49.264+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:10:49.279+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:10:49.279+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:00:00+00:00, run_after=2025-11-18 10:15:00+00:00
+[2025-11-18T10:10:49.296+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.412 seconds
+[2025-11-18T10:11:19.442+0000] {processor.py:186} INFO - Started process (PID=247) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:11:19.443+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:11:19.445+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:11:19.444+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:11:19.809+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:11:19.829+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:11:19.828+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:11:19.845+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:11:19.845+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:00:00+00:00, run_after=2025-11-18 10:15:00+00:00
+[2025-11-18T10:11:19.860+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.423 seconds
+[2025-11-18T10:11:50.181+0000] {processor.py:186} INFO - Started process (PID=249) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:11:50.183+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:11:50.185+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:11:50.185+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:11:50.549+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:11:50.567+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:11:50.566+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:11:50.586+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:11:50.585+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:00:00+00:00, run_after=2025-11-18 10:15:00+00:00
+[2025-11-18T10:11:50.603+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.426 seconds
+[2025-11-18T10:12:20.760+0000] {processor.py:186} INFO - Started process (PID=251) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:12:20.761+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:12:20.763+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:12:20.762+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:12:21.137+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:12:21.158+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:12:21.157+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:12:21.174+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:12:21.173+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:00:00+00:00, run_after=2025-11-18 10:15:00+00:00
+[2025-11-18T10:12:21.196+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.443 seconds
+[2025-11-18T10:28:35.230+0000] {processor.py:186} INFO - Started process (PID=254) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:28:35.236+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:28:35.244+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:28:35.244+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:28:35.938+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:28:35.961+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:28:35.961+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:28:35.983+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:28:35.983+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:15:00+00:00, run_after=2025-11-18 10:30:00+00:00
+[2025-11-18T10:28:36.009+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.793 seconds
+[2025-11-18T10:29:06.487+0000] {processor.py:186} INFO - Started process (PID=270) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:29:06.488+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:29:06.491+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:29:06.490+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:29:06.907+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:29:06.929+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:29:06.929+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:29:06.946+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:29:06.946+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:15:00+00:00, run_after=2025-11-18 10:30:00+00:00
+[2025-11-18T10:29:06.967+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.484 seconds
+[2025-11-18T10:29:37.487+0000] {processor.py:186} INFO - Started process (PID=272) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:29:37.489+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:29:37.494+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:29:37.494+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:29:37.940+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:29:37.961+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:29:37.961+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:29:37.980+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:29:37.980+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:15:00+00:00, run_after=2025-11-18 10:30:00+00:00
+[2025-11-18T10:29:38.000+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.525 seconds
+[2025-11-18T10:30:08.084+0000] {processor.py:186} INFO - Started process (PID=289) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:30:08.085+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:30:08.087+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:30:08.087+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:30:08.472+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:30:08.492+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:30:08.492+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:30:08.509+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:30:08.509+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:30:00+00:00, run_after=2025-11-18 10:45:00+00:00
+[2025-11-18T10:30:08.529+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.450 seconds
+[2025-11-18T10:30:38.607+0000] {processor.py:186} INFO - Started process (PID=291) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:30:38.608+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:30:38.610+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:30:38.610+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:30:39.054+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:30:39.082+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:30:39.082+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:30:39.102+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:30:39.101+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:30:00+00:00, run_after=2025-11-18 10:45:00+00:00
+[2025-11-18T10:30:39.132+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.530 seconds
+[2025-11-18T10:31:09.394+0000] {processor.py:186} INFO - Started process (PID=308) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:31:09.395+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:31:09.397+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:31:09.396+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:31:09.761+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:31:09.778+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:31:09.778+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:31:09.797+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:31:09.797+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:30:00+00:00, run_after=2025-11-18 10:45:00+00:00
+[2025-11-18T10:31:09.812+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.423 seconds
+[2025-11-18T10:31:40.043+0000] {processor.py:186} INFO - Started process (PID=310) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:31:40.044+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:31:40.047+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:31:40.046+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:31:40.436+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:31:40.455+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:31:40.454+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:31:40.470+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:31:40.470+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:30:00+00:00, run_after=2025-11-18 10:45:00+00:00
+[2025-11-18T10:31:40.488+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.450 seconds
+[2025-11-18T10:32:10.729+0000] {processor.py:186} INFO - Started process (PID=327) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:32:10.730+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:32:10.732+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:32:10.731+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:32:11.097+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:32:11.116+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:32:11.116+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:32:11.133+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:32:11.132+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:30:00+00:00, run_after=2025-11-18 10:45:00+00:00
+[2025-11-18T10:32:11.148+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.423 seconds
+[2025-11-18T10:32:41.252+0000] {processor.py:186} INFO - Started process (PID=329) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:32:41.253+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:32:41.255+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:32:41.255+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:32:41.662+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:32:41.681+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:32:41.681+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:32:41.699+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:32:41.699+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:30:00+00:00, run_after=2025-11-18 10:45:00+00:00
+[2025-11-18T10:32:41.716+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.469 seconds
+[2025-11-18T10:33:11.906+0000] {processor.py:186} INFO - Started process (PID=331) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:33:11.907+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:33:11.909+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:33:11.909+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:33:12.324+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:33:12.348+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:33:12.348+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:33:12.366+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:33:12.366+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:30:00+00:00, run_after=2025-11-18 10:45:00+00:00
+[2025-11-18T10:33:12.389+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.488 seconds
+[2025-11-18T10:33:42.600+0000] {processor.py:186} INFO - Started process (PID=333) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:33:42.602+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:33:42.604+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:33:42.604+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:33:42.873+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:33:42.896+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:33:42.896+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:33:42.916+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:33:42.916+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:30:00+00:00, run_after=2025-11-18 10:45:00+00:00
+[2025-11-18T10:33:42.936+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.342 seconds
+[2025-11-18T10:33:51.874+0000] {processor.py:186} INFO - Started process (PID=335) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:33:51.876+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:33:51.879+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:33:51.878+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:33:52.257+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:33:52.286+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:33:52.285+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:33:52.309+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:33:52.309+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:30:00+00:00, run_after=2025-11-18 10:45:00+00:00
+[2025-11-18T10:33:52.338+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.470 seconds
+[2025-11-18T10:34:22.508+0000] {processor.py:186} INFO - Started process (PID=345) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:34:22.509+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:34:22.511+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:34:22.511+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:34:22.759+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:34:22.783+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:34:22.783+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:34:22.803+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:34:22.803+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:30:00+00:00, run_after=2025-11-18 10:45:00+00:00
+[2025-11-18T10:34:22.822+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.321 seconds
+[2025-11-18T10:34:53.251+0000] {processor.py:186} INFO - Started process (PID=347) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:34:53.251+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:34:53.254+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:34:53.253+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:34:53.514+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:34:53.538+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:34:53.538+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:34:53.560+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:34:53.560+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:30:00+00:00, run_after=2025-11-18 10:45:00+00:00
+[2025-11-18T10:34:53.578+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.332 seconds
+[2025-11-18T10:35:23.646+0000] {processor.py:186} INFO - Started process (PID=349) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:35:23.647+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:35:23.649+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:35:23.649+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:35:23.913+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:35:23.938+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:35:23.937+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:35:23.957+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:35:23.957+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:30:00+00:00, run_after=2025-11-18 10:45:00+00:00
+[2025-11-18T10:35:23.979+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.339 seconds
+[2025-11-18T10:35:54.440+0000] {processor.py:186} INFO - Started process (PID=351) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:35:54.441+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:35:54.443+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:35:54.443+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:35:54.692+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:35:54.715+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:35:54.714+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:35:54.734+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:35:54.734+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:30:00+00:00, run_after=2025-11-18 10:45:00+00:00
+[2025-11-18T10:35:54.766+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.329 seconds
+[2025-11-18T10:36:24.890+0000] {processor.py:186} INFO - Started process (PID=353) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:36:24.891+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:36:24.893+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:36:24.893+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:36:25.226+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:36:25.261+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:36:25.261+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:36:25.289+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:36:25.289+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:30:00+00:00, run_after=2025-11-18 10:45:00+00:00
+[2025-11-18T10:36:25.322+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.437 seconds
+[2025-11-18T10:36:55.514+0000] {processor.py:186} INFO - Started process (PID=355) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:36:55.516+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T10:36:55.518+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:36:55.518+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:36:55.841+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T10:36:55.869+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:36:55.869+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T10:36:55.892+0000] {logging_mixin.py:190} INFO - [2025-11-18T10:36:55.892+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 10:30:00+00:00, run_after=2025-11-18 10:45:00+00:00
+[2025-11-18T10:36:55.915+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.406 seconds
+[2025-11-18T23:08:19.271+0000] {processor.py:186} INFO - Started process (PID=36) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:08:19.274+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:08:19.282+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:08:19.282+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:08:21.852+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:08:21.963+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:08:21.963+0000] {override.py:1900} INFO - Created Permission View: can edit on DAG:etl_unified_meter_data
+[2025-11-18T23:08:21.969+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:08:21.969+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG:etl_unified_meter_data
+[2025-11-18T23:08:21.972+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:08:21.972+0000] {override.py:1900} INFO - Created Permission View: can read on DAG:etl_unified_meter_data
+[2025-11-18T23:08:21.975+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:08:21.974+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:etl_unified_meter_data
+[2025-11-18T23:08:21.978+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:08:21.977+0000] {override.py:1900} INFO - Created Permission View: can read on DAG Run:etl_unified_meter_data
+[2025-11-18T23:08:21.981+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:08:21.981+0000] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:etl_unified_meter_data
+[2025-11-18T23:08:21.983+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:08:21.983+0000] {override.py:1900} INFO - Created Permission View: can create on DAG Run:etl_unified_meter_data
+[2025-11-18T23:08:21.983+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:08:21.983+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:08:21.996+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:08:21.995+0000] {dag.py:3262} INFO - Creating ORM DAG for etl_unified_meter_data
+[2025-11-18T23:08:22.004+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:08:22.004+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 22:45:00+00:00, run_after=2025-11-18 23:00:00+00:00
+[2025-11-18T23:08:22.014+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 2.812 seconds
+[2025-11-18T23:08:52.442+0000] {processor.py:186} INFO - Started process (PID=63) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:08:52.443+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:08:52.454+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:08:52.453+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:08:53.816+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:08:53.859+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:08:53.858+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:08:53.882+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:08:53.882+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 22:45:00+00:00, run_after=2025-11-18 23:00:00+00:00
+[2025-11-18T23:08:53.892+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 1.464 seconds
+[2025-11-18T23:09:24.466+0000] {processor.py:186} INFO - Started process (PID=65) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:09:24.470+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:09:24.479+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:09:24.479+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:09:25.764+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:09:25.805+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:09:25.805+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:09:25.832+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:09:25.832+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 22:45:00+00:00, run_after=2025-11-18 23:00:00+00:00
+[2025-11-18T23:09:25.852+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 1.423 seconds
+[2025-11-18T23:09:56.183+0000] {processor.py:186} INFO - Started process (PID=67) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:09:56.186+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:09:56.197+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:09:56.195+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:09:56.847+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:09:56.881+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:09:56.881+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:09:56.898+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:09:56.898+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 22:45:00+00:00, run_after=2025-11-18 23:00:00+00:00
+[2025-11-18T23:09:56.909+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.759 seconds
+[2025-11-18T23:10:27.554+0000] {processor.py:186} INFO - Started process (PID=69) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:10:27.556+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:10:27.563+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:10:27.562+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:10:28.535+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:10:28.746+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:10:28.743+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:10:28.773+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:10:28.773+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 22:45:00+00:00, run_after=2025-11-18 23:00:00+00:00
+[2025-11-18T23:10:28.787+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 1.265 seconds
+[2025-11-18T23:10:59.740+0000] {processor.py:186} INFO - Started process (PID=81) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:10:59.757+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:10:59.768+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:10:59.768+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:11:01.030+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:11:01.057+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:11:01.056+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:11:01.079+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:11:01.079+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:00:00+00:00, run_after=2025-11-18 23:15:00+00:00
+[2025-11-18T23:11:01.091+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 1.378 seconds
+[2025-11-18T23:11:31.816+0000] {processor.py:186} INFO - Started process (PID=189) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:11:31.824+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:11:31.841+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:11:31.840+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:11:33.244+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:11:34.050+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:11:34.033+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:11:34.388+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:11:34.384+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:00:00+00:00, run_after=2025-11-18 23:15:00+00:00
+[2025-11-18T23:11:34.515+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 2.712 seconds
+[2025-11-18T23:12:05.753+0000] {processor.py:186} INFO - Started process (PID=202) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:12:05.760+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:12:05.774+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:12:05.773+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:12:06.419+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:12:06.448+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:12:06.448+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:12:06.474+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:12:06.474+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:00:00+00:00, run_after=2025-11-18 23:15:00+00:00
+[2025-11-18T23:12:06.485+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.753 seconds
+[2025-11-18T23:12:37.048+0000] {processor.py:186} INFO - Started process (PID=204) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:12:37.065+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:12:37.074+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:12:37.073+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:12:37.528+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:12:37.565+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:12:37.565+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:12:37.577+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:12:37.577+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:00:00+00:00, run_after=2025-11-18 23:15:00+00:00
+[2025-11-18T23:12:37.586+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.561 seconds
+[2025-11-18T23:13:08.064+0000] {processor.py:186} INFO - Started process (PID=206) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:13:08.078+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:13:08.084+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:13:08.084+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:13:08.552+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:13:08.573+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:13:08.573+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:13:08.587+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:13:08.586+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:00:00+00:00, run_after=2025-11-18 23:15:00+00:00
+[2025-11-18T23:13:08.595+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.556 seconds
+[2025-11-18T23:13:39.301+0000] {processor.py:186} INFO - Started process (PID=220) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:13:39.306+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:13:39.310+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:13:39.310+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:13:39.727+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:13:39.751+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:13:39.751+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:13:39.763+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:13:39.763+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:00:00+00:00, run_after=2025-11-18 23:15:00+00:00
+[2025-11-18T23:13:39.771+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.498 seconds
+[2025-11-18T23:14:10.143+0000] {processor.py:186} INFO - Started process (PID=234) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:14:10.156+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:14:10.176+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:14:10.174+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:14:10.661+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:14:10.691+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:14:10.690+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:14:10.723+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:14:10.722+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:00:00+00:00, run_after=2025-11-18 23:15:00+00:00
+[2025-11-18T23:14:10.736+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.609 seconds
+[2025-11-18T23:14:41.262+0000] {processor.py:186} INFO - Started process (PID=236) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:14:41.265+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:14:41.272+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:14:41.271+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:14:42.068+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:14:42.184+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:14:42.183+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:14:42.202+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:14:42.202+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:00:00+00:00, run_after=2025-11-18 23:15:00+00:00
+[2025-11-18T23:14:42.216+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.990 seconds
+[2025-11-18T23:15:12.951+0000] {processor.py:186} INFO - Started process (PID=289) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:15:12.964+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:15:12.983+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:15:12.983+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:15:13.962+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:15:13.990+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:15:13.989+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:15:14.005+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:15:14.005+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:15:14.024+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 1.117 seconds
+[2025-11-18T23:15:44.372+0000] {processor.py:186} INFO - Started process (PID=303) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:15:44.375+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:15:44.379+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:15:44.378+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:15:44.898+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:15:44.930+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:15:44.930+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:15:44.947+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:15:44.947+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:15:44.959+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.613 seconds
+[2025-11-18T23:16:15.515+0000] {processor.py:186} INFO - Started process (PID=305) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:16:15.520+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:16:15.525+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:16:15.524+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:16:15.999+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:16:16.024+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:16:16.023+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:16:16.037+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:16:16.037+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:16:16.046+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.551 seconds
+[2025-11-18T23:16:46.302+0000] {processor.py:186} INFO - Started process (PID=307) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:16:46.309+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:16:46.314+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:16:46.314+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:16:46.781+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:16:46.815+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:16:46.815+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:16:46.827+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:16:46.827+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:16:46.835+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.586 seconds
+[2025-11-18T23:17:17.277+0000] {processor.py:186} INFO - Started process (PID=310) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:17:17.279+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:17:17.286+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:17:17.286+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:17:17.793+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:17:17.848+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:17:17.848+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:17:17.867+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:17:17.867+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:17:17.877+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.627 seconds
+[2025-11-18T23:17:48.255+0000] {processor.py:186} INFO - Started process (PID=323) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:17:48.257+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:17:48.261+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:17:48.260+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:17:48.731+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:17:48.757+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:17:48.756+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:17:48.769+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:17:48.769+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:17:48.777+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.533 seconds
+[2025-11-18T23:18:19.218+0000] {processor.py:186} INFO - Started process (PID=325) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:18:19.220+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:18:19.225+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:18:19.224+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:18:19.661+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:18:19.685+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:18:19.685+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:18:19.698+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:18:19.698+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:18:19.707+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.507 seconds
+[2025-11-18T23:18:50.495+0000] {processor.py:186} INFO - Started process (PID=335) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:18:50.498+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:18:50.505+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:18:50.504+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:18:51.106+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:18:51.130+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:18:51.130+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:18:51.143+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:18:51.143+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:18:51.150+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.674 seconds
+[2025-11-18T23:19:21.616+0000] {processor.py:186} INFO - Started process (PID=337) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:19:21.619+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:19:21.623+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:19:21.622+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:19:22.153+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:19:22.177+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:19:22.177+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:19:22.192+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:19:22.192+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:19:22.201+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.603 seconds
+[2025-11-18T23:19:52.354+0000] {processor.py:186} INFO - Started process (PID=339) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:19:52.356+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:19:52.360+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:19:52.359+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:19:52.804+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:19:52.828+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:19:52.828+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:19:52.843+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:19:52.843+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:19:52.851+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.516 seconds
+[2025-11-18T23:20:23.343+0000] {processor.py:186} INFO - Started process (PID=341) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:20:23.346+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:20:23.349+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:20:23.349+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:20:23.841+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:20:23.869+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:20:23.868+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:20:23.882+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:20:23.882+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:20:23.898+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.568 seconds
+[2025-11-18T23:20:54.271+0000] {processor.py:186} INFO - Started process (PID=343) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:20:54.273+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:20:54.278+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:20:54.277+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:20:54.911+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:20:54.933+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:20:54.932+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:20:54.946+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:20:54.946+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:20:54.964+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.716 seconds
+[2025-11-18T23:21:25.796+0000] {processor.py:186} INFO - Started process (PID=345) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:21:25.799+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:21:25.813+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:21:25.812+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:21:26.496+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:21:26.532+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:21:26.531+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:21:26.546+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:21:26.546+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:21:26.560+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.791 seconds
+[2025-11-18T23:21:57.066+0000] {processor.py:186} INFO - Started process (PID=347) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:21:57.069+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:21:57.073+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:21:57.072+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:21:57.637+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:21:57.716+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:21:57.716+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:21:57.771+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:21:57.770+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:21:57.784+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.732 seconds
+[2025-11-18T23:22:28.230+0000] {processor.py:186} INFO - Started process (PID=349) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:22:28.238+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:22:28.247+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:22:28.246+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:22:28.712+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:22:28.732+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:22:28.732+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:22:28.745+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:22:28.745+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:22:28.754+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.558 seconds
+[2025-11-18T23:22:59.124+0000] {processor.py:186} INFO - Started process (PID=351) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:22:59.127+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:22:59.132+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:22:59.132+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:22:59.598+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:22:59.620+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:22:59.620+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:22:59.633+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:22:59.633+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:22:59.641+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.562 seconds
+[2025-11-18T23:23:30.092+0000] {processor.py:186} INFO - Started process (PID=363) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:23:30.094+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:23:30.099+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:23:30.099+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:23:30.579+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:23:30.604+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:23:30.604+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:23:30.618+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:23:30.618+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:23:30.626+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.548 seconds
+[2025-11-18T23:26:38.987+0000] {processor.py:186} INFO - Started process (PID=35) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:26:38.998+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:26:39.064+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:26:39.059+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:26:50.406+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:26:50.674+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:26:50.671+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:26:50.706+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:26:50.706+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:26:50.725+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 11.826 seconds
+[2025-11-18T23:27:21.747+0000] {processor.py:186} INFO - Started process (PID=61) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:27:21.766+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:27:21.819+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:27:21.815+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:27:45.450+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:27:45.804+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:27:45.799+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:27:45.874+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:27:45.874+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:27:45.904+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 24.337 seconds
+[2025-11-18T23:28:16.802+0000] {processor.py:186} INFO - Started process (PID=64) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:28:16.805+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:28:16.848+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:28:16.844+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:28:19.871+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:28:19.940+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:28:19.939+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:28:19.989+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:28:19.989+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:15:00+00:00, run_after=2025-11-18 23:30:00+00:00
+[2025-11-18T23:28:20.038+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 3.288 seconds
+[2025-11-18T23:57:06.810+0000] {processor.py:186} INFO - Started process (PID=25) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:57:06.816+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:57:06.828+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:57:06.827+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:57:08.557+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:57:08.753+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:57:08.753+0000] {override.py:1900} INFO - Created Permission View: can edit on DAG:etl_unified_meter_data
+[2025-11-18T23:57:08.759+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:57:08.759+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG:etl_unified_meter_data
+[2025-11-18T23:57:08.761+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:57:08.761+0000] {override.py:1900} INFO - Created Permission View: can read on DAG:etl_unified_meter_data
+[2025-11-18T23:57:08.765+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:57:08.765+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:etl_unified_meter_data
+[2025-11-18T23:57:08.768+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:57:08.768+0000] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:etl_unified_meter_data
+[2025-11-18T23:57:08.772+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:57:08.772+0000] {override.py:1900} INFO - Created Permission View: can create on DAG Run:etl_unified_meter_data
+[2025-11-18T23:57:08.777+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:57:08.776+0000] {override.py:1900} INFO - Created Permission View: can read on DAG Run:etl_unified_meter_data
+[2025-11-18T23:57:08.777+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:57:08.777+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:57:08.801+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:57:08.800+0000] {dag.py:3262} INFO - Creating ORM DAG for etl_unified_meter_data
+[2025-11-18T23:57:08.812+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:57:08.812+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:30:00+00:00, run_after=2025-11-18 23:45:00+00:00
+[2025-11-18T23:57:08.825+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 2.035 seconds
+[2025-11-18T23:57:39.714+0000] {processor.py:186} INFO - Started process (PID=27) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:57:39.730+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:57:39.758+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:57:39.746+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:57:41.498+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:57:41.544+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:57:41.543+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:57:41.586+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:57:41.586+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:30:00+00:00, run_after=2025-11-18 23:45:00+00:00
+[2025-11-18T23:57:41.617+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 2.028 seconds
+[2025-11-18T23:58:12.234+0000] {processor.py:186} INFO - Started process (PID=51) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:58:12.236+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:58:12.241+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:58:12.240+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:58:12.754+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:58:12.773+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:58:12.773+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:58:12.786+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:58:12.785+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:45:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-18T23:58:12.799+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.592 seconds
+[2025-11-18T23:58:43.233+0000] {processor.py:186} INFO - Started process (PID=53) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:58:43.235+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:58:43.238+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:58:43.238+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:58:43.709+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:58:43.734+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:58:43.733+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:58:43.750+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:58:43.749+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:45:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-18T23:58:43.762+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.552 seconds
+[2025-11-18T23:59:14.066+0000] {processor.py:186} INFO - Started process (PID=55) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:59:14.068+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:59:14.073+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:59:14.072+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:59:14.615+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:59:14.636+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:59:14.635+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:59:14.656+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:59:14.655+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:45:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-18T23:59:14.666+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.630 seconds
+[2025-11-18T23:59:45.144+0000] {processor.py:186} INFO - Started process (PID=57) to work on /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:59:45.147+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_unified_meter_data_dag.py for tasks to queue
+[2025-11-18T23:59:45.152+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:59:45.151+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:59:45.622+0000] {processor.py:925} INFO - DAG(s) 'etl_unified_meter_data' retrieved from /opt/airflow/dags/etl_unified_meter_data_dag.py
+[2025-11-18T23:59:45.658+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:59:45.657+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-11-18T23:59:45.672+0000] {logging_mixin.py:190} INFO - [2025-11-18T23:59:45.672+0000] {dag.py:4180} INFO - Setting next_dagrun for etl_unified_meter_data to 2025-11-18 23:45:00+00:00, run_after=2025-11-19 00:00:00+00:00
+[2025-11-18T23:59:45.681+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_unified_meter_data_dag.py took 0.552 seconds

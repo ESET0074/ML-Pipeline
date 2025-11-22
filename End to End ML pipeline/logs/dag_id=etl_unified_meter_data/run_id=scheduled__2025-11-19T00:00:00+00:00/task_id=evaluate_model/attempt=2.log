@@ -1,0 +1,53 @@
+[2025-11-19T00:21:17.693+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-11-19T00:21:17.708+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: etl_unified_meter_data.evaluate_model scheduled__2025-11-19T00:00:00+00:00 [queued]>
+[2025-11-19T00:21:17.713+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: etl_unified_meter_data.evaluate_model scheduled__2025-11-19T00:00:00+00:00 [queued]>
+[2025-11-19T00:21:17.713+0000] {taskinstance.py:2865} INFO - Starting attempt 2 of 2
+[2025-11-19T00:21:17.720+0000] {taskinstance.py:2888} INFO - Executing <Task(PythonOperator): evaluate_model> on 2025-11-19 00:00:00+00:00
+[2025-11-19T00:21:17.725+0000] {standard_task_runner.py:72} INFO - Started process 36 to run task
+[2025-11-19T00:21:17.729+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'etl_unified_meter_data', 'evaluate_model', 'scheduled__2025-11-19T00:00:00+00:00', '--job-id', '29', '--raw', '--subdir', 'DAGS_FOLDER/etl_unified_meter_data_dag.py', '--cfg-path', '/tmp/tmp1ovcsw7q']
+[2025-11-19T00:21:17.731+0000] {standard_task_runner.py:105} INFO - Job 29: Subtask evaluate_model
+[2025-11-19T00:21:17.781+0000] {task_command.py:467} INFO - Running <TaskInstance: etl_unified_meter_data.evaluate_model scheduled__2025-11-19T00:00:00+00:00 [running]> on host 509c2b4f3771
+[2025-11-19T00:21:17.857+0000] {taskinstance.py:3131} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='etl_unified_meter_data' AIRFLOW_CTX_TASK_ID='evaluate_model' AIRFLOW_CTX_EXECUTION_DATE='2025-11-19T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-11-19T00:00:00+00:00'
+[2025-11-19T00:21:17.858+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-11-19T00:21:42.861+0000] {local_task_job_runner.py:127} ERROR - Received SIGTERM. Terminating subprocesses
+[2025-11-19T00:21:42.890+0000] {process_utils.py:132} INFO - Sending 15 to group 36. PIDs of all processes in the group: [38, 36]
+[2025-11-19T00:21:42.892+0000] {process_utils.py:87} INFO - Sending the signal 15 to group 36
+[2025-11-19T00:21:42.896+0000] {taskinstance.py:3092} ERROR - Received SIGTERM. Terminating subprocesses.
+[2025-11-19T00:21:42.914+0000] {process_utils.py:80} INFO - Process psutil.Process(pid=38, status='terminated', started='00:21:16') (38) terminated with exit code None
+[2025-11-19T00:21:42.962+0000] {taskinstance.py:3310} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 767, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 733, in _execute_callable
+    return ExecutionCallableRunner(
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py", line 406, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/opt/airflow/dags/etl_unified_meter_data_dag.py", line 168, in evaluate_model
+    subprocess.run(["python", "/opt/airflow/include/model_evaluation.py"], check=True)
+  File "/usr/local/lib/python3.10/subprocess.py", line 505, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "/usr/local/lib/python3.10/subprocess.py", line 1146, in communicate
+    self.wait()
+  File "/usr/local/lib/python3.10/subprocess.py", line 1209, in wait
+    return self._wait(timeout=timeout)
+  File "/usr/local/lib/python3.10/subprocess.py", line 1959, in _wait
+    (pid, sts) = self._try_wait(0)
+  File "/usr/local/lib/python3.10/subprocess.py", line 1917, in _try_wait
+    (pid, sts) = os.waitpid(self.pid, wait_flags)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 3094, in signal_handler
+    raise AirflowTaskTerminated("Task received SIGTERM signal")
+airflow.exceptions.AirflowTaskTerminated: Task received SIGTERM signal
+[2025-11-19T00:21:42.983+0000] {taskinstance.py:1225} INFO - Marking task as FAILED. dag_id=etl_unified_meter_data, task_id=evaluate_model, run_id=scheduled__2025-11-19T00:00:00+00:00, execution_date=20251119T000000, start_date=20251119T002117, end_date=20251119T002142
+[2025-11-19T00:21:42.998+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-11-19T00:21:43.014+0000] {process_utils.py:80} INFO - Process psutil.Process(pid=36, status='terminated', exitcode=2, started='00:21:16') (36) terminated with exit code 2
+[2025-11-19T00:21:43.020+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 143
+[2025-11-19T00:21:43.068+0000] {taskinstance.py:3900} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-11-19T00:21:43.131+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

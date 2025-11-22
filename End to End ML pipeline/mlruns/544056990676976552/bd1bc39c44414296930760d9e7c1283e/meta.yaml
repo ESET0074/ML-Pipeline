@@ -1,0 +1,15 @@
+artifact_uri: file:///app/mlruns/544056990676976552/bd1bc39c44414296930760d9e7c1283e/artifacts
+end_time: 1763526603692
+entry_point_name: ''
+experiment_id: '544056990676976552'
+lifecycle_stage: active
+run_id: bd1bc39c44414296930760d9e7c1283e
+run_name: monumental-cat-319
+run_uuid: bd1bc39c44414296930760d9e7c1283e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763526603593
+status: 3
+tags: []
+user_id: root

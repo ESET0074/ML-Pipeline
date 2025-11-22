@@ -1,0 +1,20 @@
+[2025-11-19T04:30:08.854+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-11-19T04:30:08.865+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: etl_unified_meter_data.train_forecast_model scheduled__2025-11-19T04:15:00+00:00 [queued]>
+[2025-11-19T04:30:08.869+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: etl_unified_meter_data.train_forecast_model scheduled__2025-11-19T04:15:00+00:00 [queued]>
+[2025-11-19T04:30:08.870+0000] {taskinstance.py:2865} INFO - Starting attempt 1 of 2
+[2025-11-19T04:30:08.877+0000] {taskinstance.py:2888} INFO - Executing <Task(PythonOperator): train_forecast_model> on 2025-11-19 04:15:00+00:00
+[2025-11-19T04:30:08.894+0000] {standard_task_runner.py:72} INFO - Started process 1445 to run task
+[2025-11-19T04:30:08.902+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'etl_unified_meter_data', 'train_forecast_model', 'scheduled__2025-11-19T04:15:00+00:00', '--job-id', '238', '--raw', '--subdir', 'DAGS_FOLDER/etl_unified_meter_data_dag.py', '--cfg-path', '/tmp/tmp5h24o8b2']
+[2025-11-19T04:30:08.905+0000] {standard_task_runner.py:105} INFO - Job 238: Subtask train_forecast_model
+[2025-11-19T04:30:08.947+0000] {task_command.py:467} INFO - Running <TaskInstance: etl_unified_meter_data.train_forecast_model scheduled__2025-11-19T04:15:00+00:00 [running]> on host 63d96dc5e40c
+[2025-11-19T04:30:09.001+0000] {taskinstance.py:3131} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='etl_unified_meter_data' AIRFLOW_CTX_TASK_ID='train_forecast_model' AIRFLOW_CTX_EXECUTION_DATE='2025-11-19T04:15:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-11-19T04:15:00+00:00'
+[2025-11-19T04:30:09.002+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-11-19T04:30:09.445+0000] {etl_unified_meter_data_dag.py:222} INFO - 📦 Model saved at: /opt/airflow/include/models/load_forecasting_model.pkl
+[2025-11-19T04:30:09.446+0000] {etl_unified_meter_data_dag.py:223} INFO - 📊 Metrics saved at: /opt/airflow/include/models/metrics.json
+[2025-11-19T04:30:09.446+0000] {etl_unified_meter_data_dag.py:224} INFO - 📝 Metadata saved at: /opt/airflow/include/models/metadata.pkl
+[2025-11-19T04:30:09.721+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-11-19T04:30:09.729+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-11-19T04:30:09.729+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=etl_unified_meter_data, task_id=train_forecast_model, run_id=scheduled__2025-11-19T04:15:00+00:00, execution_date=20251119T041500, start_date=20251119T043008, end_date=20251119T043009
+[2025-11-19T04:30:09.755+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-11-19T04:30:09.778+0000] {taskinstance.py:3900} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-11-19T04:30:09.779+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

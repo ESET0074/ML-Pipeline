@@ -1,0 +1,17 @@
+[2025-11-22T07:45:07.805+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-11-22T07:45:07.819+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: etl_unified_meter_data.evaluate_model scheduled__2025-11-22T07:30:00+00:00 [queued]>
+[2025-11-22T07:45:07.828+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: etl_unified_meter_data.evaluate_model scheduled__2025-11-22T07:30:00+00:00 [queued]>
+[2025-11-22T07:45:07.830+0000] {taskinstance.py:2865} INFO - Starting attempt 1 of 2
+[2025-11-22T07:45:07.837+0000] {taskinstance.py:2888} INFO - Executing <Task(PythonOperator): evaluate_model> on 2025-11-22 07:30:00+00:00
+[2025-11-22T07:45:07.840+0000] {standard_task_runner.py:72} INFO - Started process 228 to run task
+[2025-11-22T07:45:07.843+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'etl_unified_meter_data', 'evaluate_model', 'scheduled__2025-11-22T07:30:00+00:00', '--job-id', '16', '--raw', '--subdir', 'DAGS_FOLDER/etl_unified_meter_data_dag.py', '--cfg-path', '/tmp/tmp_eekvf97']
+[2025-11-22T07:45:07.845+0000] {standard_task_runner.py:105} INFO - Job 16: Subtask evaluate_model
+[2025-11-22T07:45:07.898+0000] {task_command.py:467} INFO - Running <TaskInstance: etl_unified_meter_data.evaluate_model scheduled__2025-11-22T07:30:00+00:00 [running]> on host a0d5e1872cbd
+[2025-11-22T07:45:07.987+0000] {taskinstance.py:3131} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='etl_unified_meter_data' AIRFLOW_CTX_TASK_ID='evaluate_model' AIRFLOW_CTX_EXECUTION_DATE='2025-11-22T07:30:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-11-22T07:30:00+00:00'
+[2025-11-22T07:45:07.989+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-11-22T07:45:08.004+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-11-22T07:45:08.028+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-11-22T07:45:08.029+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=etl_unified_meter_data, task_id=evaluate_model, run_id=scheduled__2025-11-22T07:30:00+00:00, execution_date=20251122T073000, start_date=20251122T074507, end_date=20251122T074508
+[2025-11-22T07:45:08.067+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-11-22T07:45:08.098+0000] {taskinstance.py:3900} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-11-22T07:45:08.104+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

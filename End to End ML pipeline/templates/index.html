@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Load Forecasting UI</title>
+    <style>
+        body {
+            font-family: Arial;
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+        input {
+            padding: 10px;
+            width: 100%;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+        button {
+            padding: 12px;
+            width: 100%;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056c7;
+        }
+        #result {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Load Forecasting</h2>
+    <label>Select Date & Time:</label>
+    <input type="datetime-local" id="datetimeInput">
+
+    <button onclick="predict()">Predict Load</button>
+
+    <div id="result"></div>
+
+    <script>
+        async function predict() {
+            const dt = document.getElementById("datetimeInput").value;
+
+            if (!dt) {
+                alert("Please select a date and time.");
+                return;
+            }
+
+            const response = await fetch("http://localhost:8000/predict", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ datetime: dt })
+            });
+
+            const data = await response.json();
+
+            document.getElementById("result").innerHTML = `
+                <b>Predicted Load:</b> ${data.predicted_energy_consumed.toFixed(2)}
+            `;
+        }
+    </script>
+</body>
+</html>

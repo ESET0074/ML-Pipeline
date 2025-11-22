@@ -1,0 +1,6 @@
+artifact_location: file:///app/mlruns/544056990676976552
+creation_time: 1763520248521
+experiment_id: '544056990676976552'
+last_update_time: 1763520248521
+lifecycle_stage: active
+name: meter_forecasting

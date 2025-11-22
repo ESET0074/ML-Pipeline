@@ -1,0 +1,19 @@
+[2025-11-19T02:45:36.470+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-11-19T02:45:36.480+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: etl_unified_meter_data.load_data manual__2025-11-19T02:45:31.516614+00:00 [queued]>
+[2025-11-19T02:45:36.484+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: etl_unified_meter_data.load_data manual__2025-11-19T02:45:31.516614+00:00 [queued]>
+[2025-11-19T02:45:36.484+0000] {taskinstance.py:2865} INFO - Starting attempt 1 of 2
+[2025-11-19T02:45:36.495+0000] {taskinstance.py:2888} INFO - Executing <Task(PythonOperator): load_data> on 2025-11-19 02:45:31.516614+00:00
+[2025-11-19T02:45:36.505+0000] {standard_task_runner.py:72} INFO - Started process 221 to run task
+[2025-11-19T02:45:36.509+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'etl_unified_meter_data', 'load_data', 'manual__2025-11-19T02:45:31.516614+00:00', '--job-id', '170', '--raw', '--subdir', 'DAGS_FOLDER/etl_unified_meter_data_dag.py', '--cfg-path', '/tmp/tmpoud6yw4y']
+[2025-11-19T02:45:36.511+0000] {standard_task_runner.py:105} INFO - Job 170: Subtask load_data
+[2025-11-19T02:45:36.542+0000] {task_command.py:467} INFO - Running <TaskInstance: etl_unified_meter_data.load_data manual__2025-11-19T02:45:31.516614+00:00 [running]> on host 63d96dc5e40c
+[2025-11-19T02:45:36.590+0000] {taskinstance.py:3131} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='etl_unified_meter_data' AIRFLOW_CTX_TASK_ID='load_data' AIRFLOW_CTX_EXECUTION_DATE='2025-11-19T02:45:31.516614+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-11-19T02:45:31.516614+00:00'
+[2025-11-19T02:45:36.606+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-11-19T02:45:36.662+0000] {logging_mixin.py:190} WARNING - /opt/airflow/dags/etl_unified_meter_data_dag.py:103 FutureWarning: Passing literal json to 'read_json' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+[2025-11-19T02:45:36.792+0000] {etl_unified_meter_data_dag.py:126} INFO - ✨ Table cleaned and fresh data loaded into unified_meter_data.
+[2025-11-19T02:45:36.792+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-11-19T02:45:36.802+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-11-19T02:45:36.803+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=etl_unified_meter_data, task_id=load_data, run_id=manual__2025-11-19T02:45:31.516614+00:00, execution_date=20251119T024531, start_date=20251119T024536, end_date=20251119T024536
+[2025-11-19T02:45:36.860+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-11-19T02:45:36.885+0000] {taskinstance.py:3900} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-11-19T02:45:36.886+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

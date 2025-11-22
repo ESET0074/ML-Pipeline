@@ -1,0 +1,15 @@
+artifact_uri: file:///app/mlruns/544056990676976552/e48889669ae24338958e4c0d9c2ffa1d/artifacts
+end_time: 1763522362578
+entry_point_name: ''
+experiment_id: '544056990676976552'
+lifecycle_stage: active
+run_id: e48889669ae24338958e4c0d9c2ffa1d
+run_name: unequaled-stork-506
+run_uuid: e48889669ae24338958e4c0d9c2ffa1d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763522362549
+status: 3
+tags: []
+user_id: root

@@ -1,0 +1,21 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# Copy application files
+COPY predict_api.py .
+COPY templates ./templates
+
+# The 'include/models' directory is mounted as a volume in docker-compose, 
+# so we do not copy it here.
+
+# Install dependencies required for running the prediction service and model loading.
+RUN pip install --no-cache-dir \
+    fastapi \
+    uvicorn \
+    pandas \
+    scikit-learn \
+    jinja2
+
+# Set the command to start the FastAPI application
+CMD ["uvicorn", "predict_api:app", "--host", "0.0.0.0", "--port", "8000"]

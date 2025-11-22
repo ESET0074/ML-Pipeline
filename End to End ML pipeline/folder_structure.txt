@@ -1,0 +1,66 @@
+.
+├── .DS_Store
+├── .dockerignore
+├── .env
+├── .gitignore
+├── Dockerfile.airflow
+├── Dockerfile.fastapi
+├── Dockerfile.mlflow
+├── README.md
+├── airflow.cfg
+├── airflow_settings.yaml
+├── dags
+│   ├── .airflowignore
+│   ├── __pycache__
+│   │   └── etl_unified_meter_data_dag.cpython-312.pyc
+│   └── etl_unified_meter_data_dag.py
+├── docker-compose.yml
+├── folder_structure.txt
+├── include
+│   ├── data
+│   │   └── raw
+│   │       └── meter_data_partA.csv
+│   └── models
+│       ├── load_forecasting_model.pkl
+│       └── metrics.json
+├── init
+│   └── Backup.sql
+├── init-db.sql
+├── logs
+│   ├── dag_id=etl_unified_meter_data
+│   │   ├── run_id=manual__2025-11-18T100650.362161+0000
+│   │   │   └── task_id=extract_data
+│   │   │       ├── attempt=1.log
+│   │   │       └── attempt=2.log
+│   │   ├── run_id=scheduled__2025-11-18T094500+0000
+│   │   │   └── task_id=extract_data
+│   │   │       ├── attempt=1.log
+│   │   │       └── attempt=2.log
+│   │   ├── run_id=scheduled__2025-11-18T100000+0000
+│   │   │   └── task_id=extract_data
+│   │   │       ├── attempt=1.log
+│   │   │       └── attempt=2.log
+│   │   └── run_id=scheduled__2025-11-18T101500+0000
+│   │       └── task_id=extract_data
+│   │           ├── attempt=1.log
+│   │           └── attempt=2.log
+│   ├── dag_processor_manager
+│   │   └── dag_processor_manager.log
+│   └── scheduler
+│       └── 2025-11-18
+│           └── etl_unified_meter_data_dag.py.log
+├── mlflow.db
+├── mlruns
+├── model_evaluation.py
+├── packages.txt
+├── plugins
+├── predict_api.py
+├── requirements.txt
+├── templates
+│   └── index.html
+├── tests
+│   └── dags
+│       └── test_dag_example.py
+└── webserver_config.py
+
+26 directories, 38 files
